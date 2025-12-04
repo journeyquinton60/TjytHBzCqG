@@ -1,0 +1,7 @@
+import random
+
+options = ["A", "B", "C", "D", "E"]
+
+for _ in range(15):
+    answer = random.choice(options)
+    print(answer)
